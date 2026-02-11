@@ -1,0 +1,99 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FONDO VERANO */
+body {
+    height: 100vh;
+    background: linear-gradient(
+        to top,
+        #ff7a5c,
+        #ffb347,
+        #ffe66d,
+        #7fd7ff
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+/* SOL */
+body::before {
+    content: "";
+    position: absolute;
+    top: 5%;
+    right: 8%;
+    width: 180px;
+    height: 180px;
+    background: radial-gradient(circle, #fff7b2, #ffcc33);
+    border-radius: 50%;
+    box-shadow: 0 0 70px rgba(255, 204, 51, 0.9);
+    z-index: 0;
+}
+
+/* ANIMALES MARINOS GRANDES Y QUIETOS */
+body::after {
+    content: "🐢     🐬     🐠";
+    position: absolute;
+    bottom: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 7rem;
+    opacity: 0.95;
+    z-index: 0;
+}
+
+/* CONTENEDOR PARA LOS TEXTOS */
+h1, h2, h3 {
+    font-size: 2.8rem;
+    letter-spacing: 3px;
+    margin: 12px 0;
+    color: #fff;
+}
+
+/* RECUADRO */
+h1 {
+    padding: 18px 50px;
+    background: rgba(255, 255, 255, 0.25);
+    border: 3px solid rgba(255, 255, 255, 0.7);
+    border-radius: 20px 20px 0 0;
+    backdrop-filter: blur(6px);
+    text-shadow: 0 0 12px #ff4081;
+}
+
+h2 {
+    padding: 18px 50px;
+    background: rgba(255, 255, 255, 0.22);
+    border-left: 3px solid rgba(255, 255, 255, 0.7);
+    border-right: 3px solid rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(6px);
+    text-shadow: 0 0 12px #00e5ff;
+}
+
+h3 {
+    padding: 18px 50px;
+    background: rgba(255, 255, 255, 0.25);
+    border: 3px solid rgba(255, 255, 255, 0.7);
+    border-radius: 0 0 20px 20px;
+    backdrop-filter: blur(6px);
+    text-shadow: 0 0 12px #76ff03;
+}
+
+/* FLORES HAWAIANAS */
+h1::before,
+h1::after,
+h3::before,
+h3::after {
+    content: "🌺";
+    margin: 0 12px;
+}
+
+
+
+
